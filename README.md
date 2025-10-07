@@ -1,0 +1,2 @@
+# RICE
+School website
